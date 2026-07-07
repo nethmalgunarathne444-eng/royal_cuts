@@ -151,6 +151,13 @@ header{
     justify-content:center;
 }
 
+.hero-image img{
+    width:min(100%, 420px);
+    max-width:420px;
+    height:auto;
+    
+}
+
 /* ==========================
    Packages
 ========================== */
